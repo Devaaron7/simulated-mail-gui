@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Team postcard attachment</title>
+  <desc id="desc">A simple illustrated postcard used as a sample email image attachment.</desc>
+  <rect width="960" height="720" fill="#f7fbff"/>
+  <rect x="92" y="86" width="776" height="548" rx="22" fill="#ffffff" stroke="#d7e3f4" stroke-width="8"/>
+  <rect x="142" y="144" width="676" height="302" rx="18" fill="#dff3ff"/>
+  <circle cx="250" cy="242" r="54" fill="#fbbc04"/>
+  <path d="M142 390 C260 304 330 318 434 396 C536 472 632 466 818 340 L818 446 L142 446 Z" fill="#7ec9a6"/>
+  <path d="M142 420 C264 360 364 380 454 426 C566 484 684 494 818 408 L818 446 L142 446 Z" fill="#34a853"/>
+  <rect x="180" y="500" width="360" height="24" rx="12" fill="#5f6368"/>
+  <rect x="180" y="544" width="520" height="18" rx="9" fill="#a8b0ba"/>
+  <rect x="180" y="580" width="430" height="18" rx="9" fill="#c5cbd3"/>
+  <circle cx="720" cy="542" r="54" fill="#d93025"/>
+  <path d="M696 542 L714 560 L746 524" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,56 @@
+{
+  "emails": [
+    {
+      "id": "welcome-thread",
+      "from": "maria.lopez@example.test",
+      "to": "you@example.test",
+      "subject": "Welcome to the simulated inbox",
+      "body": "I added a short conversation and an image attachment so you can see how the mailbox handles threads and files.",
+      "date": "2026-04-24T09:30:00-04:00",
+      "unread": true,
+      "attachments": [
+        {
+          "name": "team-postcard.svg",
+          "path": "team-postcard.svg",
+          "type": "image/svg+xml"
+        }
+      ],
+      "conversation": [
+        {
+          "from": "maria.lopez@example.test",
+          "to": "you@example.test",
+          "body": "Here is the first pass at the demo inbox. The attachment should open in the browser and show inline in the message.",
+          "date": "2026-04-24T09:30:00-04:00",
+          "attachments": [
+            {
+              "name": "team-postcard.svg",
+              "path": "team-postcard.svg",
+              "type": "image/svg+xml"
+            }
+          ]
+        },
+        {
+          "from": "you@example.test",
+          "to": "maria.lopez@example.test",
+          "body": "Looks good. Can this also support multiple JSON files in the messages folder?",
+          "date": "2026-04-24T09:42:00-04:00"
+        },
+        {
+          "from": "maria.lopez@example.test",
+          "to": "you@example.test",
+          "body": "Yes. Add any number of .json files to messages and use the refresh button to reload them.",
+          "date": "2026-04-24T09:45:00-04:00"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "from": "orders@fictional-shop.example",
+      "to": "you@example.test",
+      "subject": "Your order confirmation",
+      "body": "Your simulated order has been processed. This message is generated from messages/sample-inbox.json.",
+      "date": "2026-04-23T16:10:00-04:00",
+      "unread": false
+    }
+  ]
+}
